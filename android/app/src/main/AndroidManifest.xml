@@ -42,8 +42,5 @@
             <data android:mimeType="text/plain"/>
             
         </intent>
-        <intent>
-        <data android:mimeType="Bouton/plain"/>
-        </intent>
     </queries>
 </manifest>
